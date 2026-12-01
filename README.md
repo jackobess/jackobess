@@ -2,7 +2,9 @@
 
 Après 20 ans d'intégration de systèmes d'information hospitaliers chez Cerner / Oracle (interfaces, reprise de données, management d'équipe), je me suis reconverti vers l'**IA, Data Science et Machine Learning** : 13 projets réalisés dans le parcours *Data Scientist Machine Learning* d'OpenClassrooms.
 
-Ce qui me motive : mettre l'IA au service de projets **utiles et concrets**.
+Ce qui me motive : mettre une IA frugale au service de projets **utiles et concrets**.
+  
+📄 [Mon CV](JB_CV.md)  
 
 ### 🚀 Projet IA personnel
 
