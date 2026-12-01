@@ -6,7 +6,7 @@ Ce qui me motive : mettre l'IA au service de projets **utiles et concrets**.
 
 ### 🚀 Projet IA personnel
 
-- 💬 **[AskJack](https://askjack.streamlit.app)** : un assistant RAG qui répond aux questions des recruteurs sur mon parcours (FAISS, Mistral APIs, Streamlit).  
+- 💬 **[AskJack](https://askjack.streamlit.app/?src=github)** : un assistant RAG qui répond aux questions des recruteurs sur mon parcours (FAISS, Mistral APIs, Streamlit).  
 [Repo GitHub](https://github.com/jackobess/OC_Projet13) &nbsp;&nbsp;·&nbsp;&nbsp;  [Livrables de projet](https://github.com/jackobess/jackobess/tree/main/P13)
 
 ### 🧪 Mes 13 projets de formation OpenClassrooms (Data Scientist - Machine Learning)
