@@ -11,7 +11,7 @@
 
 - 13 projets de bout en bout : régression et classification (XGBoost, LightGBM, SHAP), clustering, vision (ResNet50), RAG et agents LLM (Mistral, FAISS, Ragas, Pydantic AI)
 - Mise en production : API FastAPI, Docker, CI/CD GitHub Actions, MLflow, monitoring Evidently
-- Projet final : AskJack, assistant RAG en ligne qui répond aux recruteurs sur mon parcours → [askjack.streamlit.app](https://askjack.streamlit.app)
+- Projet final : AskJack, assistant RAG en ligne qui répond aux recruteurs sur mon parcours → [askjack.streamlit.app](https://askjack.streamlit.app/?src=cv-md)
 
 ## Compétences
 
